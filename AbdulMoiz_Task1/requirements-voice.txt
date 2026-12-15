@@ -1,0 +1,4 @@
+-r requirements.txt
+SpeechRecognition[audio]>=3.10,<4
+pyttsx3>=2.90,<3
+vosk>=0.3.45,<0.4

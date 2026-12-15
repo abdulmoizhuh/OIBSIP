@@ -1,0 +1,55 @@
+test_custom (test_assistant.TestNOVA.test_custom) ... ok
+test_duration (test_assistant.TestNOVA.test_duration) ... ok
+test_email_cancel (test_assistant.TestNOVA.test_email_cancel) ... ok
+test_email_confirm (test_assistant.TestNOVA.test_email_confirm) ... ok
+test_email_mock (test_assistant.TestNOVA.test_email_mock) ... ok
+test_greeting (test_assistant.TestNOVA.test_greeting) ... ok
+test_knowledge (test_assistant.TestNOVA.test_knowledge) ... ok
+test_nlp (test_assistant.TestNOVA.test_nlp) ... ok
+test_reminder (test_assistant.TestNOVA.test_reminder) ... ok
+test_search (test_assistant.TestNOVA.test_search) ... ok
+test_time_date (test_assistant.TestNOVA.test_time_date) ... ok
+test_unknown_and_exit (test_assistant.TestNOVA.test_unknown_and_exit) ... ok
+test_weather_missing_key (test_assistant.TestNOVA.test_weather_missing_key) ... ok
+test_weather_mock (test_assistant.TestNOVA.test_weather_mock) ... ok
+test_duration_edge_cases (test_refined.TestConversation.test_duration_edge_cases) ... ok
+test_email_cancel_subject (test_refined.TestConversation.test_email_cancel_subject) ... ok
+test_intent_priority (test_refined.TestConversation.test_intent_priority) ... ok
+test_knowledge_no_false_match (test_refined.TestConversation.test_knowledge_no_false_match) ... ok
+test_qa_unknown_confirm (test_refined.TestConversation.test_qa_unknown_confirm) ... ok
+test_qa_unknown_decline (test_refined.TestConversation.test_qa_unknown_decline) ... ok
+test_search_cancel (test_refined.TestConversation.test_search_cancel) ... ok
+test_search_followup (test_refined.TestConversation.test_search_followup) ... ok
+test_search_punctuation (test_refined.TestConversation.test_search_punctuation) ... ok
+test_silence_both (test_refined.TestConversation.test_silence_both) ... ok
+test_transcript_both_tiers (test_refined.TestConversation.test_transcript_both_tiers) ... ok
+test_weather_city_and_followup (test_refined.TestConversation.test_weather_city_and_followup) ... ok
+test_mic_failure_keyboard (test_refined.TestVoiceSimulation.test_mic_failure_keyboard) ... Recipient: receiver@example.com
+Recipient: receiver@example.com
+Listening... (speak now)
+ok
+test_network_failure_keyboard (test_refined.TestVoiceSimulation.test_network_failure_keyboard) ... Listening... (speak now)
+ok
+test_recognition_config (test_refined.TestVoiceSimulation.test_recognition_config) ... Listening... (speak now)
+You: کیا حال ہے
+ok
+test_speech_worker_silent (test_refined.TestVoiceSimulation.test_speech_worker_silent) ... NOVA: first
+NOVA: second
+ok
+test_timeout_silent (test_refined.TestVoiceSimulation.test_timeout_silent) ... Listening... (speak now)
+ok
+test_unclear_cooldown (test_refined.TestVoiceSimulation.test_unclear_cooldown) ... Listening... (speak now)
+[Unclear audio detected]
+Listening... (speak now)
+[Unclear audio detected]
+Listening... (speak now)
+[Unclear audio detected]
+Tip: move closer to the microphone or try another --language / --mic.
+Listening... (speak now)
+[Unclear audio detected]
+ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.083s
+
+OK

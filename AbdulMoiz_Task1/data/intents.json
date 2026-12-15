@@ -1,0 +1,104 @@
+{
+  "greeting": [
+    "hello",
+    "hi",
+    "hey there",
+    "good morning",
+    "good evening",
+    "salam",
+    "assalam o alaikum"
+  ],
+  "wellbeing": [
+    "how are you",
+    "hello how are you",
+    "kya haal hai",
+    "kya hal hai",
+    "kaise ho",
+    "how are you doing"
+  ],
+  "time": [
+    "what time is it",
+    "could you please tell me what time it is",
+    "i would like to know the current time",
+    "can you tell me the time",
+    "abhi kitne baj rahe hain",
+    "nova time batao",
+    "mujhe current time bata do",
+    "tell me the clock time"
+  ],
+  "date": [
+    "what is the date",
+    "what day is today",
+    "tell me todays date",
+    "aaj kya din hai",
+    "current date",
+    "date batao"
+  ],
+  "help": [
+    "help",
+    "how can you help me",
+    "what can you do",
+    "show commands",
+    "what are your features"
+  ],
+  "thanks": [
+    "thank you",
+    "thanks",
+    "thank you so much",
+    "shukriya"
+  ],
+  "fine": [
+    "i am fine",
+    "i am good",
+    "i am doing well",
+    "main theek hun"
+  ],
+  "name": [
+    "what is your name",
+    "who are you",
+    "tell me your name"
+  ],
+  "weather": [
+    "weather in Lahore",
+    "tell me temperature in London",
+    "Bahawalpur ka weather batao",
+    "will it rain tomorrow in Islamabad",
+    "forecast for Karachi",
+    "how is the weather today"
+  ],
+  "email": [
+    "send an email",
+    "i want to send an email",
+    "compose email",
+    "write an email",
+    "email bhejo"
+  ],
+  "reminder": [
+    "remind me in five minutes",
+    "i need you to remind me in five minutes",
+    "set a timer",
+    "set an alarm",
+    "set a reminder",
+    "yaad dilao"
+  ],
+  "search": [
+    "search for Python",
+    "google cats",
+    "please search for recipes",
+    "can you search for tutorials"
+  ],
+  "qa": [
+    "what is Python",
+    "who invented Python",
+    "explain loops",
+    "what causes rain",
+    "what is the meaning of time",
+    "how do I learn programming",
+    "write a basic Python program",
+    "what is the capital of Japan",
+    "how does a computer work",
+    "explain object oriented programming",
+    "what is time complexity",
+    "what is the weathering of rocks"
+  ]
+}

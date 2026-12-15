@@ -1,0 +1,19 @@
+NOVA V2.0 — regression test report
+Python 3.13.5
+Tests: 32 per round. Each round uses a fresh process and a different PYTHONHASHSEED.
+Microphone and API calls are simulated; no real email is sent.
+
+Round 01: PASS — Ran 32 tests in 0.099s | OK
+Round 02: PASS — Ran 32 tests in 0.104s | OK
+Round 03: PASS — Ran 32 tests in 0.095s | OK
+Round 04: PASS — Ran 32 tests in 0.093s | OK
+Round 05: PASS — Ran 32 tests in 0.093s | OK
+Round 06: PASS — Ran 32 tests in 0.092s | OK
+Round 07: PASS — Ran 32 tests in 0.113s | OK
+Round 08: PASS — Ran 32 tests in 0.094s | OK
+Round 09: PASS — Ran 32 tests in 0.094s | OK
+Round 10: PASS — Ran 32 tests in 0.090s | OK
+
+Total: 10/10 rounds passed, 320/320 repeated test executions passed.
+CLI smoke tests (both beginner.py and advanced.py --text --silent): passed for transcript phrases and clean exit.
+Physical audio, live API access and Windows microphone compatibility remain unverified.
